@@ -49,8 +49,9 @@ An independent engineering project exploring intelligent electric vehicle chargi
 
 - Deep reinforcement learning using PPO.
 - Custom simulation environment for EV charging.
-- Electricity market-based charging and discharging decisions.
-- Battery degradation and state-of-charge constraints.
+- Charging and discharging decisions under synthetic electricity price scenarios.
+- Battery degradation modeling, state-of-charge limits, and soft departure targets.
+- Comparative evaluation against a baseline across 100 paired test scenarios.
 
 **Technologies:** Python, Gymnasium, Stable-Baselines3, NumPy, Matplotlib
 
